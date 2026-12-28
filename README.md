@@ -1,6 +1,6 @@
 # Waypoint Manager
 
-**FleetIdentity · Windows x64 · Free public beta**
+**FleetCrew · Windows x64 · Free public beta**
 
 Place a waypoint in Star Citizen and see its bearing as you turn your head. Waypoint Manager reads the visible game window on your PC, draws markers and offers a radar view. You stay in control of the ship.
 
@@ -9,28 +9,33 @@ Place a waypoint in Star Citizen and see its bearing as you turn your head. Wayp
 > This is an independent community project, neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games. Review of compliance with [RSI's rules](https://robertsspaceindustries.com/en/tos) is ongoing. The app is unsigned. For this beta, we recommend solo navigation with automatic SID lookup, fleet sharing and research uploads off. Read the data notes below before running the app.
 
 <!-- latest-build -->
-## Download FleetIdentity
+## Download FleetCrew
 
-**[Download the Windows x64 ZIP · 127 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261228-201143z-badf7812bc5c/Waypoint-Manager-x64.zip)**
+**[Download the Windows x64 ZIP · 130 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261228-223454z-7c8cf14782b0/Waypoint-Manager-x64.zip)**
 
-[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261228-201143z-badf7812bc5c) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261228-201143z-badf7812bc5c/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261228-201143z-badf7812bc5c/FleetContacts-Flight-Check.txt)
+[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261228-223454z-7c8cf14782b0) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261228-223454z-7c8cf14782b0/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261228-223454z-7c8cf14782b0/FleetContacts-Flight-Check.txt)
 
-Build `windows-20261228-201143z-badf7812bc5c`
+Build `windows-20261228-223454z-7c8cf14782b0`
 
-ZIP SHA-256 `badf7812bc5cc41a2d14fbbeea92413d505019906207695cf01ce5ba738ad968`
+ZIP SHA-256 `7c8cf14782b0ed225775ba543403b6ec07ed932ba0cf79a3c55819cb89b96ed3`
 
 ### Guides included in the ZIP
+
+The PDFs cover FleetIdentity. Use **START HERE.txt** in the ZIP for the new controls and current sharing options.
 
 - [Pilot Guide · 12 pages · PDF](https://raw.githubusercontent.com/SpaceCutlet/Waypoint-Manager-Public/83bb3d4df9b45815482ab6062abcaa847ca4a5e8/guides/windows-20261228-201143z-badf7812bc5c/Waypoint-Manager-Pilot-Guide.pdf) covers first flight, contacts, UPLINK, navigation and privacy. See page 9 for HDR and page 10 for transparent HUD radar.
 - [Contributor Guide · 2 pages · PDF](https://raw.githubusercontent.com/SpaceCutlet/Waypoint-Manager-Public/83bb3d4df9b45815482ab6062abcaa847ca4a5e8/guides/windows-20261228-201143z-badf7812bc5c/Waypoint-Manager-Contributor-Guide.pdf) explains voluntary local sampling without drawings. Keep **Read contact labels** on. Turn off both General overlay switches and **Show radar this session** under Radar. **Pause HUD** stops reading. Uploading is optional.
 
 ### What changed
 
-- **One marker per matching ship.** A fresh green fleet marker takes priority on Command Radar, HUD radar and the HUD. The green marker keeps the circle callsign. A matching ship label disappears from the overlay and HUD list. Contact detection and any enabled reports continue.
-- **Update both pilots for game-name matching.** In UPLINK, **Position + name** shares the sender’s game name from telemetry when available. Matching uses the full name and ignores capitalization. After 30 seconds without a telemetry name, the receiver uses the callsign until a fresh name arrives. Older clients can still connect.
-- **Check your version.** Look for **FleetIdentity · v20261228.200239** at the bottom right of the main Manager window.
+**FleetCrew · v20261228.223318** brings same-ship crew markers, automatic fleet rejoin and contact follow to Windows x64. Update participating pilots together. Multi-pilot checks used simulated crews. Live flight checks are still open.
 
-A name match alone cannot confirm identity. A coincidental match can hide another ship, and a misread name can leave a duplicate. The multi-pilot checks used simulated pilots. Verification in a live flight is still open.
+- **One ship, one marker.** In Options → Advanced → CnC crew, enable grouping for this session. With expanded DisplayInfo, a pilot and three fleetmates appear as **Nova +3**. Board their ship to see individual teammates on your HUD. Radar stays grouped. Unknown ship classes or unclear readings can leave separate markers. Keep local crew debug off stream.
+- **Remember a fleet.** UPLINK can rejoin one open fleet on startup. Choose automatic position, game name and contact sharing separately. All start off. Quit keeps saved choices. Leave fleet clears them.
+- **Follow a contact.** Right-click a marker in Command Radar and choose **Center on contact**. Zoom or orbit while following. Peripheral stardust helps show movement. Press **Home** to return.
+- **Read the HUD.** Unresolved labels get gray brackets. Brief recognition gaps are less likely to flash a duplicate contact. A hollow marker after a same-system quantum exit shows a last-known or approximate position for up to 30 seconds.
+
+Crew grouping adds fleet-specific ship matches and roles to shared positions. The raw ship and seat IDs stay on your PC.
 
 <!-- /latest-build -->
 
@@ -51,7 +56,7 @@ If **Waiting for DisplayInfo** persists, clear the upper right and check CamDir,
 
 - **Navigation and contacts.** The app reads the game window locally. Contact reading starts on and can be turned off in Options. Waypoints and settings live in the extracted folder. Optional game telemetry uses your local connection. Keep passphrases private.
 - **SID lookup.** Off by default. Enabling this sends recognized handles to RSI's website. Leave it off while review is pending.
-- **UPLINK.** Joining stores membership on your PC and the fleet server. Circle managers can see members and callsigns even when offline. Per-fleet sharing starts off. **Position + name** sends your position, callsign and available telemetry game name to the relay and your selected fleet. It can also share warp status, destination and ETA. Only updated clients receive the game name. Contact sharing can send detected names and positions to the server and selected fleet. Live tracks are temporary. Membership records persist separately.
+- **UPLINK.** Joining stores membership on your PC and the fleet server. Circle managers can see members and callsigns even when offline. Per-fleet sharing starts off. **Share position** sends your position and callsign to the relay and selected fleet. **Game name** adds your available telemetry handle. If you opt into auto-sharing, your choices can resume with UPLINK closed on restart. Review them before collecting samples. **Leave fleet** clears the saved choices for that fleet. Position sharing can also include warp status, destination, ETA and provisional arrival fixes. If crew grouping is enabled this session, it includes fleet-specific ship matches, role and seat association. Only updated clients receive the game name. Contact sharing can send detected names and positions to the server and selected fleet. Live tracks are temporary. Membership records persist separately.
 - **Research.** Optional local snapshots and game-log reading start off. A manual contribution can send selected images and, if chosen, log data to SpaceCutlet. Those files may identify players. Leave collection and uploads off for ordinary use. Never post recordings, logs, access codes or your app folder publicly.
 
 ## Support and privacy

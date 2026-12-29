@@ -1,6 +1,6 @@
 # Waypoint Manager
 
-**FleetCrew · Windows x64 · Free public beta**
+**NavScale · Windows x64 · Free public beta**
 
 Place a waypoint in Star Citizen and see its bearing as you turn your head. Waypoint Manager reads the visible game window on your PC, draws markers and offers a radar view. You stay in control of the ship.
 
@@ -9,15 +9,15 @@ Place a waypoint in Star Citizen and see its bearing as you turn your head. Wayp
 > This is an independent community project, neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games. Review of compliance with [RSI's rules](https://robertsspaceindustries.com/en/tos) is ongoing. The app is unsigned. For this beta, we recommend solo navigation with automatic SID lookup, fleet sharing and research uploads off. Read the data notes below before running the app.
 
 <!-- latest-build -->
-## Download FleetCrew
+## Download NavScale
 
-**[Download the Windows x64 ZIP · 130 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261228-223454z-7c8cf14782b0/Waypoint-Manager-x64.zip)**
+**[Download the Windows x64 ZIP · 130 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261229-021234z-7ba0659b39e4/Waypoint-Manager-x64.zip)**
 
-[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261228-223454z-7c8cf14782b0) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261228-223454z-7c8cf14782b0/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261228-223454z-7c8cf14782b0/FleetContacts-Flight-Check.txt)
+[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261229-021234z-7ba0659b39e4) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261229-021234z-7ba0659b39e4/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261229-021234z-7ba0659b39e4/FleetContacts-Flight-Check.txt)
 
-Build `windows-20261228-223454z-7c8cf14782b0`
+Build `windows-20261229-021234z-7ba0659b39e4`
 
-ZIP SHA-256 `7c8cf14782b0ed225775ba543403b6ec07ed932ba0cf79a3c55819cb89b96ed3`
+ZIP SHA-256 `7ba0659b39e4929b7598dc81b5d92500a5f7a8a870d8686d5e354ee26e64f512`
 
 ### Guides included in the ZIP
 
@@ -28,7 +28,11 @@ The PDFs cover FleetIdentity. Use **START HERE.txt** in the ZIP for the new cont
 
 ### What changed
 
-**FleetCrew · v20261228.223318** brings same-ship crew markers, automatic fleet rejoin and contact follow to Windows x64. Update participating pilots together. Multi-pilot checks used simulated crews. Live flight checks are still open.
+**NavScale · v20261229.021104** automatically adjusts navigation OCR for enlarged DisplayInfo text, including on 5120 × 2160 ultrawide displays. Keep expanded DisplayInfo fully visible in the upper right. No extra setup is needed.
+
+Both readers recovered Root position, camera direction and field of view in an offline screenshot test. Planetary position was still unavailable. Live alignment and HDR at this resolution need flight testing.
+
+### Also included from FleetCrew
 
 - **One ship, one marker.** In Options → Advanced → CnC crew, enable grouping for this session. With expanded DisplayInfo, a pilot and three fleetmates appear as **Nova +3**. Board their ship to see individual teammates on your HUD. Radar stays grouped. Unknown ship classes or unclear readings can leave separate markers. Keep local crew debug off stream.
 - **Remember a fleet.** UPLINK can rejoin one open fleet on startup. Choose automatic position, game name and contact sharing separately. All start off. Quit keeps saved choices. Leave fleet clears them.

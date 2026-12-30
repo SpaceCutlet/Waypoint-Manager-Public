@@ -1,6 +1,6 @@
 # Waypoint Manager
 
-**NativeCaptures · Windows x64 · Free public beta**
+**MovingLock · Windows x64 · Free public beta**
 
 Place a waypoint in Star Citizen and see its bearing as you turn your head. Waypoint Manager reads the visible game window on your PC, draws markers and offers a radar view. You stay in control of the ship.
 
@@ -9,33 +9,30 @@ Place a waypoint in Star Citizen and see its bearing as you turn your head. Wayp
 > This is an independent community project, neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games. Review of compliance with [RSI's rules](https://robertsspaceindustries.com/en/tos) is ongoing. The app is unsigned. For this beta, we recommend solo navigation with automatic SID lookup, fleet sharing and Pathfinder uploads off. Read the data notes below before running the app.
 
 <!-- latest-build -->
-## Download NativeCaptures
+## Download MovingLock
 
-**[Download the Windows x64 ZIP · 130 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-060716z-29de448799b8/Waypoint-Manager-x64.zip)**
+**[Download the Windows x64 ZIP · 130 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-164403z-bcf15cbae11e/Waypoint-Manager-x64.zip)**
 
-[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261230-060716z-29de448799b8) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-060716z-29de448799b8/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-060716z-29de448799b8/FleetContacts-Flight-Check.txt)
+[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261230-164403z-bcf15cbae11e) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-164403z-bcf15cbae11e/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-164403z-bcf15cbae11e/FleetContacts-Flight-Check.txt)
 
-Version **20261230.060528** · Build `windows-20261230-060716z-29de448799b8`
+Version **20261230.164243** · Build `windows-20261230-164403z-bcf15cbae11e`
 
-ZIP SHA-256 `29de448799b8415150bde64de99281142ad3406d0d8baf312210fabe43b838e3`
+ZIP SHA-256 `bcf15cbae11e314d5c3cbfd1630f26d14138118daa35772cb6ae8bdc121b22b0`
 
 ### What changed
 
-**Manual navigation recordings and contact snapshots now keep the original HDR or SDR pixels before OCR resizing.** This helps us train OCR across different resolutions and font sizes. The live OCR model is unchanged and flight performance still needs verification.
+**Keep flying as tracking starts.** With Auto grid on, you can turn immediately after a same-system quantum jump. Waypoint checks fresh DisplayInfo readings as you move. Planetary alignment can complete sooner, and there are extra checks at the edge of Nyx I.
 
-- **Manual navigation** saves up to 21 samples of the upper-right DisplayInfo area. The separate playback video is SDR and can be scaled.
-- **Contact snapshots** can include original images of names and distances. The 8-bit image you see in review is a separate preview.
-- Both include game resolution and available saved Star Citizen HDR settings. Unsaved changes can differ. The settings file stays on your PC. Larger samples can increase storage and upload size.
-
-**Volunteers must opt in again.** If the old version is sharing, choose **Turn off** there before switching. In the new version, open **Options → General → Pathfinder Program** and connect this PC if needed. Read the data notes below before enabling **GIGASHAREMAXXING**. Connecting alone starts no capture or upload.
-
+- **Est** marks early waypoint and fleet bearings. These can disappear if the readings become unreliable. Check the system, grid and **Tracking** before saving a position. A marker can take time to appear. Live combat timing still needs verification.
+- **Pathfinder → Turn off** stops automatic capture and clears the saved opt-in. If the last batch or a clip is pending, check the counts. **Finish pending** sends only the listed items from this session. **Stop now** cancels uploads and retries, even while finishing. An upload already underway may finish while you choose. Unconfirmed files stay on this PC and won’t send automatically later.
+- **Upgrading from NativeCaptures.** A saved opt-in can carry over. Turn off automatic sharing in the old copy before switching. Check your choice in **Options → General → Pathfinder Program**. Connecting alone starts no capture or upload.
 - **Fleet positions.** Fleet/7 shows pilots on your shard by default. To include other and unknown shards, select **Receive across shards** for that fleet. Clients older than Fleet/7 can connect but cannot receive fleet positions.
 - **Orgmates.** Open **Contacts → Org Control** to manage organization IDs. Automatic matching can highlight orgmates with pink diamonds. It requires the separate, optional RSI lookup described below.
 - **Storage.** Manual recordings stay on your PC until you remove them. Use **Review & send → Clean up sent files** to review eligible copies and confirm removal. The app removes new automatic recordings locally after the server confirms receipt. Unconfirmed files can stay local.
 
 ### Included instructions
 
-Read **START HERE.txt** in the ZIP for current controls, privacy and Pathfinder. Some bundled text still uses the **FlightLink** name. Earlier sharing choices cannot enable the new automatic format. The [Pilot Guide · PDF](https://raw.githubusercontent.com/SpaceCutlet/Waypoint-Manager-Public/83bb3d4df9b45815482ab6062abcaa847ca4a5e8/guides/windows-20261228-201143z-badf7812bc5c/Waypoint-Manager-Pilot-Guide.pdf) covers setup, navigation, contacts and radar. Some controls predate this update.
+Read **START HERE.txt** in the ZIP for current controls, privacy and Pathfinder. Some bundled text still uses the **FlightLink** name. The [Pilot Guide · PDF](https://raw.githubusercontent.com/SpaceCutlet/Waypoint-Manager-Public/83bb3d4df9b45815482ab6062abcaa847ca4a5e8/guides/windows-20261228-201143z-badf7812bc5c/Waypoint-Manager-Pilot-Guide.pdf) covers setup, navigation, contacts and radar. Some controls predate this update.
 
 <!-- /latest-build -->
 
@@ -43,7 +40,7 @@ Read **START HERE.txt** in the ZIP for current controls, privacy and Pathfinder.
 
 1. Download **Waypoint-Manager-x64.zip** above. GitHub's automatic source archives contain the documentation. In PowerShell, run `Get-FileHash .\Waypoint-Manager-x64.zip` in your download folder and compare it with the SHA-256 above. Stop if it differs.
 2. Close any earlier version. Extract the entire ZIP into a **new writable folder**. Keep the old folder for your saves and rollback. Check the sharing choice in any older copy before using it again. Read `START HERE.txt` and the data notes below.
-3. Open **Waypoint Manager.exe**. In the cockpit, enable expanded DisplayInfo and return to normal zoom. If alignment stalls after loading, choose **Align** or **Realign** once and hold the view steady.
+3. Open **Waypoint Manager.exe**. In the cockpit, enable expanded DisplayInfo and return to normal zoom. Leave Auto grid on and keep flying. If tracking stays stuck after loading, check that the text is readable and try **Align** or **Realign** once.
 4. Try a nearby waypoint. Markers are estimates and can disappear when text is obscured. Check your instruments before acting on a marker.
 
 ## Capture mode

@@ -1,6 +1,6 @@
 # Waypoint Manager
 
-**MovingLock · Windows x64 · Free public beta**
+**SnareLink · Windows x64 · Free public beta**
 
 Place a waypoint in Star Citizen and see its bearing as you turn your head. Waypoint Manager reads the visible game window on your PC, draws markers and offers a radar view. You stay in control of the ship.
 
@@ -9,34 +9,28 @@ Place a waypoint in Star Citizen and see its bearing as you turn your head. Wayp
 > This is an independent community project, neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games. Review of compliance with [RSI's rules](https://robertsspaceindustries.com/en/tos) is ongoing. The app is unsigned. For this beta, we recommend solo navigation with automatic SID lookup, fleet sharing and Pathfinder uploads off. Read the data notes below before running the app.
 
 <!-- latest-build -->
-## Download MovingLock
+## Download SnareLink
 
-**MovingLock downloads are back.** Microsoft confirmed the Defender alert for this build’s `Manager.exe` was a false positive and removed the detection.
+**[Download the Windows x64 ZIP · 131 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261231-174608z-c7ad07b6390d/Waypoint-Manager-x64.zip)**
 
-**Please update Microsoft Defender before extracting the ZIP.** Open **Windows Security → Virus & threat protection → Protection updates → Check for updates**. If Defender quarantined the old copy, leave it there and extract the full ZIP into a new folder. Keep protection on. If the alert returns, please stop and report it.
+[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261231-174608z-c7ad07b6390d) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261231-174608z-c7ad07b6390d/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261231-174608z-c7ad07b6390d/FleetContacts-Flight-Check.txt)
 
-**[Download the Windows x64 ZIP · 130 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-164403z-bcf15cbae11e/Waypoint-Manager-x64.zip)**
+Version **20261231.173750** · Build `windows-20261231-174608z-c7ad07b6390d`
 
-[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261230-164403z-bcf15cbae11e) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-164403z-bcf15cbae11e/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-164403z-bcf15cbae11e/FleetContacts-Flight-Check.txt)
+ZIP SHA-256 `c7ad07b6390d1c1057aefd5c1ee1b461af474688308bb4d03e5a2870c2897164`
 
-Version **20261230.164243** · Build `windows-20261230-164403z-bcf15cbae11e`
-
-ZIP SHA-256 `bcf15cbae11e314d5c3cbfd1630f26d14138118daa35772cb6ae8bdc121b22b0`
+**Before upgrading**, turn off automatic Pathfinder sharing in your old copy. Close Manager and extract the complete ZIP into a new writable folder. Keep the old folder for rollback. Update Microsoft Defender before extracting. Leave protection on and any quarantined files in place. If you see an alert, stop and report it.
 
 ### What changed
 
-**Keep flying as tracking starts.** With Auto grid on, you can turn immediately after a same-system quantum jump. Waypoint checks fresh DisplayInfo readings as you move. Planetary alignment can complete sooner, and there are extra checks at the edge of Nyx I.
-
-- **Est** marks early waypoint and fleet bearings. These can disappear if the readings become unreliable. Check the system, grid and **Tracking** before saving a position. A marker can take time to appear. Live combat timing still needs verification.
-- **Pathfinder → Turn off** stops automatic capture and clears the saved opt-in. If the last batch or a clip is pending, check the counts. **Finish pending** sends only the listed items from this session. **Stop now** cancels uploads and retries, even while finishing. An upload already underway may finish while you choose. Unconfirmed files stay on this PC and won’t send automatically later.
-- **Upgrading from NativeCaptures.** A saved opt-in can carry over. Turn off automatic sharing in the old copy before switching. Check your choice in **Options → General → Pathfinder Program**. Connecting alone starts no capture or upload.
-- **Fleet positions.** Fleet/7 shows pilots on your shard by default. To include other and unknown shards, select **Receive across shards** for that fleet. Clients older than Fleet/7 can connect but cannot receive fleet positions.
-- **Orgmates.** Open **Contacts → Org Control** to manage organization IDs. Automatic matching can highlight orgmates with pink diamonds. It requires the separate, optional RSI lookup described below.
-- **Storage.** Manual recordings stay on your PC until you remove them. Use **Review & send → Clean up sent files** to review eligible copies and confirm removal. The app removes new automatic recordings locally after the server confirms receipt. Unconfirmed files can stay local.
+- **Modules → Snare** lets you detect your own snare and adjust the 20 km sphere. Enable **Detect my snare** before charging. Keep expanded DisplayInfo visible. A missed flash or lost tracking can hide a field. An inside warning estimates your location and cannot tell you why your ship stopped.
+- **Friendly Snare fields** appear with **Show on HUD** in the same fleet, system and shard. You can receive with local detection and outgoing sharing off. Both pilots need compatible clients. MovingLock pilots can still share ordinary fleet data.
+- **Pathfinder uploads** default to 5 Mbps. Set 0 for unlimited. Automatic navigation clips pause after two triggers until a minute of steady tracking. Limits are three per rolling hour and six per launch, with one failed-start trigger per launch. The navigation reader is unchanged.
+- **New sharing warning.** Review the data notes below before sending. Pilots upgrading from MovingLock or earlier must opt in again to resume automatic sharing.
 
 ### Included instructions
 
-Read **START HERE.txt** in the ZIP for current controls, privacy and Pathfinder. Some bundled text still uses the **FlightLink** name. The [Pilot Guide · PDF](https://raw.githubusercontent.com/SpaceCutlet/Waypoint-Manager-Public/83bb3d4df9b45815482ab6062abcaa847ca4a5e8/guides/windows-20261228-201143z-badf7812bc5c/Waypoint-Manager-Pilot-Guide.pdf) covers setup, navigation, contacts and radar. Some controls predate this update.
+Read **START HERE.txt** in the ZIP for current controls, privacy and Pathfinder. The [Pilot Guide · PDF](https://raw.githubusercontent.com/SpaceCutlet/Waypoint-Manager-Public/83bb3d4df9b45815482ab6062abcaa847ca4a5e8/guides/windows-20261228-201143z-badf7812bc5c/Waypoint-Manager-Pilot-Guide.pdf) covers setup, navigation, contacts and radar. Some controls predate this update.
 
 <!-- /latest-build -->
 
@@ -58,7 +52,9 @@ If **Waiting for DisplayInfo** persists, clear the upper right and check CamDir,
 - **Navigation and contacts.** The app reads the game window locally. Contact reading starts on. Waypoints and ordinary settings live in the extracted folder. Optional game telemetry uses your local connection. Keep passphrases private.
 - **SID lookup.** Off by default. If enabled, recognized contact handles, including possible misreads, and your available live telemetry handle can go to RSI’s public site. RSI permission remains unconfirmed. Pathfinder never turns this lookup on.
 - **UPLINK.** Joining stores membership on your PC and the fleet server and sends a fleet-specific shard comparison value even if you keep your position private. Circle managers can see members and callsigns offline. Outgoing position, game name, crew information and contact sharing start off for new fleets. Check **Custom Sharing Settings** before rejoining. Shared data can include destinations, estimated arrivals, ship matches, roles, names and locations. A saved startup fleet can reconnect on launch. **Leave fleet** disconnects and suspends startup. Turn sharing off to revoke saved choices.
+- **Snare sharing.** In UPLINK, choose **Custom Sharing Settings → Share my active snare center** for each fleet. This sends your fixed center, system and callsign to the relay and eligible fleetmates. It can reveal where you deployed even with position sharing off. Detection and sending start off. **Share all four streams** does not enable Snare. Turn off the separate choice to stop sending.
 - **Pathfinder access.** Optional enrollment creates a sender key protected by Windows for this account. No game login is required. Access lasts 30 days and can renew during use. **Manage pilot access…** lets you renew or revoke access. **Forget on this PC** removes the local key only. Access, receipts, the automatic sharing choice and default recordings live under this Windows account and can persist across upgrades.
+- **OCR review.** New manual and automatic contributions include the Manager release, version and source revision, plus the game build when available. OpenAI Codex may review isolated images of navigation numbers, contact names and distances. This review excludes video, notes and logs.
 - **Manual contributions.** You choose what to send to SpaceCutlet. A game-window clip can show chat, names and locations. Manual video is SDR and may be scaled even when original HUD crops are HDR. It includes timing, tracking failures, up to 21 original DisplayInfo samples, display and capture diagnostics, and any note you add. Uncheck name recognition to limit analysis to navigation. This does not blur the video. Contact snapshots can contain original name and distance images and readings. New clips and snapshots include available saved game HDR settings covering HDR on or off, reference white and peak brightness. Sanitized spelling matches are optional.
 - **GIGASHAREMAXXING.** Off by default. Ticking the acknowledgment and choosing **SWARM IT!** enables automatic capture and uploads on each launch until you select **Turn off** in Pathfinder. Three seconds of failed readings before a first fix, or about a second of lost tracking after a fix, can trigger a report. Focus changes and known travel are excluded.
 - **Automatic navigation data.** Up to ten seconds of sampled upper-right DisplayInfo crops can show names or chat. Samples retain their original pixels before OCR resizing. HDR stays HDR and SDR stays SDR. Reports include timing, resolution, Windows HDR status and saved Star Citizen HDR settings when available, including HDR on/off, reference white and peak brightness. Unsaved changes can differ. Capture can affect performance and high-resolution uploads can be larger.

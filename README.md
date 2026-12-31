@@ -9,15 +9,11 @@ Place a waypoint in Star Citizen and see its bearing as you turn your head. Wayp
 > This is an independent community project, neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games. Review of compliance with [RSI's rules](https://robertsspaceindustries.com/en/tos) is ongoing. The app is unsigned. For this beta, we recommend solo navigation with automatic SID lookup, fleet sharing and Pathfinder uploads off. Read the data notes below before running the app.
 
 <!-- latest-build -->
-## Download MovingLock
+## Download status
 
-**[Download the Windows x64 ZIP · 130 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-164403z-bcf15cbae11e/Waypoint-Manager-x64.zip)**
+**MovingLock downloads are temporarily paused.** Microsoft Defender quarantined Manager.exe on a pilot's PC. We are investigating a possible false positive. If you already downloaded this build, please wait to run it and leave any quarantined files in place.
 
-[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261230-164403z-bcf15cbae11e) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-164403z-bcf15cbae11e/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261230-164403z-bcf15cbae11e/FleetContacts-Flight-Check.txt)
-
-Version **20261230.164243** · Build `windows-20261230-164403z-bcf15cbae11e`
-
-ZIP SHA-256 `bcf15cbae11e314d5c3cbfd1630f26d14138118daa35772cb6ae8bdc121b22b0`
+[MovingLock release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261230-164403z-bcf15cbae11e)
 
 ### What changed
 
@@ -38,7 +34,7 @@ Read **START HERE.txt** in the ZIP for current controls, privacy and Pathfinder.
 
 ## First flight
 
-1. Download **Waypoint-Manager-x64.zip** above. GitHub's automatic source archives contain the documentation. In PowerShell, run `Get-FileHash .\Waypoint-Manager-x64.zip` in your download folder and compare it with the SHA-256 above. Stop if it differs.
+1. Please wait until downloads resume before following these steps.
 2. Close any earlier version. Extract the entire ZIP into a **new writable folder**. Keep the old folder for your saves and rollback. Check the sharing choice in any older copy before using it again. Read `START HERE.txt` and the data notes below.
 3. Open **Waypoint Manager.exe**. In the cockpit, enable expanded DisplayInfo and return to normal zoom. Leave Auto grid on and keep flying. If tracking stays stuck after loading, check that the text is readable and try **Align** or **Realign** once.
 4. Try a nearby waypoint. Markers are estimates and can disappear when text is obscured. Check your instruments before acting on a marker.

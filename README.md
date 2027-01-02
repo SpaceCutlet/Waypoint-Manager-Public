@@ -1,6 +1,6 @@
 # Waypoint Manager
 
-**SnareLink · Windows x64 · Free public beta**
+**SnareSight · Windows x64 · Free public beta**
 
 Place a waypoint in Star Citizen and see its bearing as you turn your head. Waypoint Manager reads the visible game window on your PC, draws markers and offers a radar view. You stay in control of the ship.
 
@@ -9,24 +9,25 @@ Place a waypoint in Star Citizen and see its bearing as you turn your head. Wayp
 > This is an independent community project, neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games. Review of compliance with [RSI's rules](https://robertsspaceindustries.com/en/tos) is ongoing. The app is unsigned. For this beta, we recommend solo navigation with automatic SID lookup, fleet sharing and Pathfinder uploads off. Read the data notes below before running the app.
 
 <!-- latest-build -->
-## Download SnareLink
+## Download SnareSight
 
-**[Download the Windows x64 ZIP · 131 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261231-174608z-c7ad07b6390d/Waypoint-Manager-x64.zip)**
+**[Download the Windows x64 ZIP · 131 MB](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20270102-022800z-f04df7d97cec/Waypoint-Manager-x64.zip)**
 
-[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20261231-174608z-c7ad07b6390d) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261231-174608z-c7ad07b6390d/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20261231-174608z-c7ad07b6390d/FleetContacts-Flight-Check.txt)
+[Release notes](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/tag/windows-20270102-022800z-f04df7d97cec) · [SHA-256 file](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20270102-022800z-f04df7d97cec/Waypoint-Manager-x64.zip.sha256) · [Optional flight checklist](https://github.com/SpaceCutlet/Waypoint-Manager-Public/releases/download/windows-20270102-022800z-f04df7d97cec/FleetContacts-Flight-Check.txt)
 
-Version **20261231.173750** · Build `windows-20261231-174608z-c7ad07b6390d`
+Version **20270102.022600** · Build `windows-20270102-022800z-f04df7d97cec`
 
-ZIP SHA-256 `c7ad07b6390d1c1057aefd5c1ee1b461af474688308bb4d03e5a2870c2897164`
+ZIP SHA-256 `f04df7d97cec988b2941127846ac164de356e455c4068b80d831f68ad290584d`
 
 **Before upgrading**, turn off automatic Pathfinder sharing in your old copy. Close Manager and extract the complete ZIP into a new writable folder. Keep the old folder for rollback. Update Microsoft Defender before extracting. Leave protection on and any quarantined files in place. If you see an alert, stop and report it.
 
 ### What changed
 
-- **Modules → Snare** lets you detect your own snare and adjust the 20 km sphere. Enable **Detect my snare** before charging. Keep expanded DisplayInfo visible. A missed flash or lost tracking can hide a field. An inside warning estimates your location and cannot tell you why your ship stopped.
-- **Friendly Snare fields** appear with **Show on HUD** in the same fleet, system and shard. You can receive with local detection and outgoing sharing off. Both pilots need compatible clients. MovingLock pilots can still share ordinary fleet data.
-- **Pathfinder uploads** default to 5 Mbps. Set 0 for unlimited. Automatic navigation clips pause after two triggers until a minute of steady tracking. Limits are three per rolling hour and six per launch, with one failed-start trigger per launch. The navigation reader is unchanged.
-- **New sharing warning.** Review the data notes below before sending. Pilots upgrading from MovingLock or earlier must opt in again to resume automatic sharing.
+- **Snare on both radars.** Command Radar and HUD radar now show local and friendly 20 km fields at their fixed centers. Owner labels on the HUD and both radars show the distance from your ship to each center, even when you pan the map.
+- **Separate draw distances.** In **Modules → Snare**, set **Sphere** and **Center + label** independently. Both start at 300 km. These settings affect the world overlay only. Inside warnings, radar, the active list and sharing continue.
+- **Three optional OCR trials.** Open **Options → Advanced → OCR trials**. Navigation OCR can recover missing readings on wide HDR displays. The Nameplate filter looks for repeated HUD text mistaken for contacts. Distance OCR retries unclear ranges. Each starts on **Standard** and can be switched back separately.
+
+Try one **Experimental** option at a time, solo, with sharing off. Use Auto or Adaptive HDR for the trials. Switching navigation restarts alignment. Changing either contact option clears contact tracks. Watch for incorrect positions, jumps, hidden contacts and wrong ranges. Return that row to **Standard** if you see a problem. The trials do not enable recording or sharing. If you already share your position, the selected navigation reader supplies it.
 
 ### Included instructions
 
